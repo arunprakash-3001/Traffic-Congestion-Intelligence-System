@@ -1,0 +1,32 @@
+project:
+  name: Traffic Congestion Intelligence System
+  timezone: Asia/Kolkata
+
+paths:
+  sample_data: data/sample/traffic_sample.csv
+  raw_data: data/raw/traffic_raw.csv
+  processed_data: data/processed/traffic_processed.csv
+  eda_summary: data/processed/eda_summary.json
+  model_artifact: models/best_traffic_model.joblib
+
+collector:
+  public_csv_url_env: PUBLIC_TRAFFIC_CSV_URL
+  timestamp_column: timestamp
+  column_mapping:
+    timestamp: timestamp
+    location_id: location_id
+    location_name: location_name
+    latitude: latitude
+    longitude: longitude
+    traffic_volume: traffic_volume
+    avg_speed_kmph: avg_speed_kmph
+    road_capacity: road_capacity
+    accident_count: accident_count
+    weather_condition: weather_condition
+
+ml:
+  target_congestion: congestion_score
+  target_volume: traffic_volume
+  test_size: 0.2
+  random_state: 42
+

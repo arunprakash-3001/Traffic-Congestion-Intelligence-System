@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+pytest-cache-files-*/
+.streamlit/
+models/*.joblib
+data/raw/*.csv
+data/processed/*
+reports/
+.env

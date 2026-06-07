@@ -1,0 +1,13 @@
+flowchart TD
+    A["Public Traffic CSV / API"] --> B["data/raw/traffic_raw.csv"]
+    S["Sample Data Generator"] --> B
+    B --> C["ETL Validation and Cleaning"]
+    C --> D["data/processed/traffic_processed.csv"]
+    D --> E["MySQL Warehouse"]
+    D --> F["EDA Reports"]
+    D --> G["ML Feature Engineering"]
+    G --> H["Model Comparison"]
+    H --> I["models/best_traffic_model.joblib"]
+    E --> J["Dashboard"]
+    I --> J
+    D --> K["Advanced Scoring, Alerts, Route Recommendations"]
